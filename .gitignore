@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+config.py
+cleaned_data.csv
+report.txt
+ai_insights.txt
